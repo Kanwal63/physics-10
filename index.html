@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Champion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app-container">
+
+        <!-- Login Screen -->
+        <div id="login-screen" class="screen active">
+            <div class="login-frame">
+                <div class="header-banner">
+                    <h1>SHAHEEN SCHOOL & COACHING CENTER</h1>
+                    <h2>WhatsApp: +92 313 868 2068</h2>
+                </div>
+                <h3 class="login-title">معلومات درج کریں</h3>
+                
+                <label for="name-entry" class="info-label">:آپ کا نام (Your Name)</label>
+                <input type="text" id="name-entry" class="info-entry">
+
+                <label for="phone-entry" class="info-label">:فون نمبر (Phone Number)</label>
+                <input type="text" id="phone-entry" class="info-entry">
+
+                <button id="start-quiz-btn" class="start-button">کوئز شروع کریں (Start Quiz)</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <span id="welcome-label"></span>
+                <span class="quiz-title">Sound - آواز</span>
+                <button id="view-record-btn">View Record</button>
+            </div>
+            
+            <div class="status-bar">
+                <span id="progress-label"></span>
+                <span id="score-label">Score: 0</span>
+            </div>
+
+            <div class="question-container">
+                <p id="question-eng"></p>
+                <p id="question-urdu"></p>
+            </div>
+
+            <div id="options-container">
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+            </div>
+
+            <div id="feedback-label"></div>
+        </div>
+
+    </div>
+
+    <!-- Record Modal -->
+    <div id="record-modal" class="modal">
+        <div class="modal-content">
+            <h3 class="record-title">--- Player Record ---</h3>
+            <p id="record-name"></p>
+            <p id="record-phone"></p>
+            <p id="record-attempted"></p>
+            <p id="record-correct" class="correct-text"></p>
+            <p id="record-incorrect" class="wrong-text"></p>
+            <p id="record-score"></p>
+            <p id="record-percentage"></p>
+            <div class="modal-buttons">
+                <button id="print-record-btn">Print Record</button>
+                <button id="close-modal-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
